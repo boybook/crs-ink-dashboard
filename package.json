@@ -1,0 +1,44 @@
+{
+  "name": "crs-ink-dashboard",
+  "version": "0.1.0",
+  "description": "Platform-oriented CRS account dashboard for monochrome e-ink displays",
+  "homepage": "https://github.com/boybook/crs-ink-dashboard#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boybook/crs-ink-dashboard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/boybook/crs-ink-dashboard/issues"
+  },
+  "author": "boybook",
+  "keywords": [
+    "claude-relay-service",
+    "codex",
+    "claude",
+    "e-ink",
+    "dashboard",
+    "zectrix"
+  ],
+  "type": "module",
+  "bin": {
+    "crs-ink": "./src/cli.js",
+    "crs-ink-dashboard": "./src/cli.js"
+  },
+  "scripts": {
+    "setup": "node src/cli.js setup",
+    "preview": "node src/cli.js preview",
+    "once": "node src/cli.js once",
+    "start": "node src/cli.js run",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.8.4",
+    "commander": "^14.0.0",
+    "opentype.js": "^1.3.4",
+    "sharp": "^0.34.3"
+  },
+  "license": "MIT"
+}
